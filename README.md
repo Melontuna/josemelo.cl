@@ -17,6 +17,7 @@ Si un video no carga y el trabajo tiene código de YouTube, el sitio muestra esa
 ## Si cambias el reel
 En computador, el cabezal del reel se arrastra y la imagen lo sigue con una copia liviana, `media/reel-proxy.mp4` (270 × 480, 10 cuadros por segundo, sin sonido). Al subir un reel nuevo, exporta también esa copia y reemplázala. Si no la tienes, deja vacío el campo "Copia liviana del reel": el cabezal funciona igual, solo que la imagen responde más lento.
 Actualiza además los segundos de cada parte en "Partes del reel".
+Súbelo a R2 con un nombre nuevo (`reel-v3.mp4`, por ejemplo) y cambia la dirección en "Video del reel": si reemplazas un archivo con el mismo nombre, Cloudflare puede seguir mostrando el anterior por un rato.
 
 ## Editarlo sin código
 Entra a https://app.pagescms.org con tu cuenta de GitHub y abre este repositorio. Los formularios salen de `.pages.yml`. Cada cambio que guardes aparece en el sitio en unos minutos.
