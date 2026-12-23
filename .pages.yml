@@ -140,6 +140,7 @@ content:
       - { name: correo, label: "Correo", type: string }
       - { name: cv, label: "Currículum", type: string }
       - { name: cv_bajar, label: "Descargar en PDF", type: string }
+      - { name: cv_boton, label: "Descargar CV", type: string }
       - { name: cerrar, label: "Cerrar", type: string }
       - { name: anterior, label: "Anterior", type: string }
       - { name: siguiente, label: "Siguiente", type: string }

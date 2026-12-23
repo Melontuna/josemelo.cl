@@ -586,7 +586,8 @@ document.fonts.load('100px Empalme').finally(async()=>{reArmar();requestAnimatio
     trae('datos/sitio.json').then(s=>{if(s.reel&&s.reel!==V.getAttribute('src'))V.src=s.reel;if(s.reel_poster)V.poster=s.reel_poster;const i=Math.max(0,PALETAS.findIndex(p=>p.id===s.paleta));orden=s.portada||[];giro=-i*90;girar();paleta(i);
       const f=()=>s.formacion&&pon($('#formacion'),de(s,'formacion'));f();alIdioma.push(f);rutaProxy=s.reel_proxy||'';indice(s.capitulos);linea(s.experiencia);
       $('#correo').textContent=s.correo;$('#correo').href='mailto:'+s.correo;$('#wsp').textContent=s.telefono;$('#wsp').href='https://wa.me/'+s.whatsapp;$('#lin').href=s.linkedin;
-      if(s.cv){$('#cv').href=s.cv;$('#cvcaja').hidden=false} estirar()}),
+      if(s.cv){for(const a of [$('#cv'),$('#cvboton')]){a.href=s.cv;a.hidden=false}$('#cvcaja').hidden=false}   // sin archivo en "cv", los dos enlaces al currículum no aparecen
+      estirar()}),
     trae('datos/trabajos.json').then(t=>{obras=t;pintarObras()}).catch(()=>$('#horizontales').textContent=fr('error'))]);
   if(obras.length){montarClips();pintar(1)}
   let id='es';try{id=localStorage.getItem('idioma')||'es'}catch{} traducir(id==='en'?'en':'es');

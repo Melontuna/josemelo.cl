@@ -5,6 +5,7 @@ Sitio estático en HTML, CSS y JS, sin instalación ni compilación. Dirección:
 | Carpeta | Qué tiene |
 | --- | --- |
 | `datos/` | Trabajos, textos en inglés, partes del reel, experiencia y contacto |
+| `cv/` | El currículum que bajan los botones del sitio |
 | `media/` | Clips cortos, imágenes fijas, íconos y vista previa para compartir |
 | `sonidos/` | Sonidos de los juegos escondidos; origen y licencias en `LEEME.txt` |
 | `fuentes/` | MZ Empalme y MZ Pista (propias) y Chivo (licencia OFL) |
