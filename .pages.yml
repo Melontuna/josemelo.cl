@@ -1,0 +1,151 @@
+# Formularios para editar el sitio sin código en https://app.pagescms.org
+media:
+  - name: media
+    label: Clips cortos e imágenes
+    input: media
+    output: media
+  - name: cv
+    label: Currículum
+    input: cv
+    output: cv
+content:
+  - name: trabajos
+    label: Trabajos
+    type: file
+    path: datos/trabajos.json
+    format: json
+    list: true
+    fields:
+      - { name: id, label: "Identificador (sin espacios ni tildes)", type: string, required: true }
+      - { name: titulo, label: "Título", type: string, required: true }
+      - { name: corto, label: "Título corto para la portada (opcional)", type: string }
+      - { name: formato, label: "Formato", type: select, options: { values: ["vertical", "horizontal"] } }
+      - { name: tipo, label: "Tipo", type: select, options: { values: ["Campaña", "Nota", "Motion", "3D", "Storyboard", "Institucional", "Cine y TV"] } }
+      - { name: ano, label: "Año", type: string }
+      - { name: rol, label: "Mi rol", type: string }
+      - { name: texto, label: "Descripción", type: text }
+      - { name: cliente, label: "Cliente", type: string }
+      - { name: productora, label: "Productora", type: string }
+      - { name: duracion, label: "Duración (minutos:segundos)", type: string }
+      - { name: loop, label: "Clip corto sin sonido (MP4)", type: file, options: { media: media } }
+      - { name: poster, label: "Imagen fija", type: image, options: { media: media } }
+      - { name: video, label: "Video completo (dirección en Cloudflare, https://videos.josemelo.cl/nombre.mp4)", type: string }
+      - { name: youtube, label: "Respaldo en YouTube (solo el código del video)", type: string }
+      - { name: desde, label: "Segundo en que parte en YouTube", type: number }
+      - { name: hasta, label: "Segundo en que termina en YouTube", type: number }
+      - { name: bucle, label: "Se repite en bucle", type: boolean }
+      - { name: foco, label: "Encuadre dentro de las O, por ejemplo 50% 38%", type: string }
+      - { name: vimeo, label: "Número del video en Vimeo", type: string }
+      - { name: enlace, label: "Otro enlace", type: string }
+      - name: en
+        label: En inglés
+        type: object
+        fields:
+          - { name: titulo, label: "Título", type: string }
+          - { name: corto, label: "Título corto", type: string }
+          - { name: tipo, label: "Tipo", type: string }
+          - { name: ano, label: "Año", type: string }
+          - { name: rol, label: "Mi rol", type: string }
+          - { name: texto, label: "Descripción", type: text }
+          - { name: cliente, label: "Cliente", type: string }
+          - { name: habla, label: "Idioma del video", type: string }
+  - name: sitio
+    label: Contacto, reel y experiencia
+    type: file
+    path: datos/sitio.json
+    format: json
+    fields:
+      - { name: cv, label: "Currículum en PDF (vacío: no se muestra)", type: file, options: { media: cv } }
+      - { name: paleta, label: "Paleta con que abre el sitio", type: select, options: { values: ["pabellon", "lima", "mostaza", "lila"] } }
+      - { name: correo, label: "Correo", type: string }
+      - { name: telefono, label: "Teléfono visible", type: string }
+      - { name: whatsapp, label: "WhatsApp (solo números)", type: string }
+      - { name: linkedin, label: "LinkedIn", type: string }
+      - { name: reel, label: "Video del reel (dirección en Cloudflare)", type: string }
+      - { name: reel_poster, label: "Imagen del reel", type: image, options: { media: media } }
+      - { name: reel_proxy, label: "Copia liviana del reel, para arrastrar el cabezal (vacío: no se usa)", type: string }
+      - { name: formacion, label: "Formación", type: string }
+      - name: capitulos
+        label: Partes del reel
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: "Nombre", type: string }
+          - { name: desde, label: "Segundo inicial", type: number }
+          - { name: hasta, label: "Segundo final", type: number }
+          - name: en
+            label: En inglés
+            type: object
+            fields:
+              - { name: nombre, label: "Nombre", type: string }
+      - name: experiencia
+        label: Experiencia
+        type: object
+        list: true
+        fields:
+          - { name: lugar, label: "Lugar", type: string }
+          - { name: cargo, label: "Cargo", type: string }
+          - { name: periodo, label: "Periodo en palabras", type: string }
+          - { name: desde, label: "Desde (AAAA-MM)", type: string }
+          - { name: hasta, label: "Hasta (AAAA-MM; vacío si sigue)", type: string }
+          - { name: texto, label: "Descripción", type: text }
+          - { name: enlace, label: "Enlace", type: string }
+          - name: en
+            label: En inglés
+            type: object
+            fields:
+              - { name: lugar, label: "Lugar", type: string }
+              - { name: cargo, label: "Cargo", type: string }
+              - { name: periodo, label: "Periodo", type: string }
+              - { name: texto, label: "Descripción", type: text }
+      - { name: portada, label: "Orden en la portada (identificadores; el celular usa los primeros 8)", type: string, list: true }
+      - name: en
+        label: En inglés
+        type: object
+        fields:
+          - { name: formacion, label: "Formación", type: string }
+  - name: ingles
+    label: Textos fijos en inglés
+    type: file
+    path: datos/ingles.json
+    format: json
+    fields:
+      - { name: secciones, label: "Secciones", type: string }
+      - { name: trabajos, label: "Trabajos", type: string }
+      - { name: experiencia, label: "Experiencia", type: string }
+      - { name: contacto, label: "Contacto", type: string }
+      - { name: saltar, label: "Ir a los trabajos", type: string }
+      - { name: rol, label: "Editor de video y motion designer", type: string }
+      - { name: intro, label: "Edito y animo campañas de salud pública, notas y reels para el Ministerio de Salud en Azar Producciones. Antes", type: text }
+      - { name: ver_reel, label: "Ver el reel", type: string }
+      - { name: escribirme, label: "Escribirme", type: string }
+      - { name: reel_texto, label: "Un minuto y 38 segundos, en ocho partes. Toca una para saltar ahí.", type: text }
+      - { name: reel_video, label: "Reel 2026 de José Melo", type: string }
+      - { name: filtrar, label: "Filtrar trabajos", type: string }
+      - { name: verticales, label: "Piezas verticales", type: string }
+      - { name: anteriores, label: "Piezas anteriores", type: string }
+      - { name: mas, label: "Más piezas", type: string }
+      - { name: formacion_t, label: "Formación", type: string }
+      - { name: herramientas, label: "Herramientas", type: string }
+      - { name: h_edicion, label: "Edición y posproducción", type: string }
+      - { name: h_color, label: "Color", type: string }
+      - { name: h_animacion, label: "Animación", type: string }
+      - { name: h_camara, label: "Cámara", type: string }
+      - { name: h_audio, label: "Audio", type: string }
+      - { name: h_idiomas, label: "Idiomas", type: string }
+      - { name: h_animacion_d, label: "Blender en 3D, OpenToonz en 2D", type: string }
+      - { name: h_camara_d, label: "Sony FS5, a6500 y a7 III, Canon C200, DJI Pocket 2", type: string }
+      - { name: h_idiomas_d, label: "Español nativo, inglés avanzado", type: string }
+      - { name: hablemos, label: "Hablemos", type: string }
+      - { name: correo, label: "Correo", type: string }
+      - { name: cv, label: "Currículum", type: string }
+      - { name: cv_bajar, label: "Descargar en PDF", type: string }
+      - { name: cerrar, label: "Cerrar", type: string }
+      - { name: anterior, label: "Anterior", type: string }
+      - { name: siguiente, label: "Siguiente", type: string }
+      - { name: elegir, label: "Elegir un trabajo", type: string }
+      - { name: piano, label: "Sintetizador de ocho notas", type: string }
+      - { name: disparo, label: "Sacar una foto", type: string }
+      - { name: credito_son, label: "Incluye una grabación de horsthorstensen (Freesound), modificada.", type: text }
+      - { name: susto, label: "Screamer", type: string }
+      - { name: boom, label: "Autodestrucción", type: string }

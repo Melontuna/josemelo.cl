@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es-CL" data-paleta="pabellon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>José Melo, editor de video y motion designer</title>
+<meta name="description" content="Editor de video y motion designer en Santiago, Chile. Campañas de salud pública, notas, motion graphics, 3D y cine.">
+<!-- Mientras esta línea exista, Google no muestra el sitio: solo entra quien tiene el enlace. Bórrala para abrirlo a los buscadores. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://josemelo.cl/">
+<!-- vista previa al compartir por WhatsApp, LinkedIn o correo -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="José Melo">
+<meta property="og:title" content="José Melo, editor de video y motion designer">
+<meta property="og:description" content="Editor de video y motion designer en Santiago, Chile. Campañas de salud pública, notas, motion graphics, 3D y cine.">
+<meta property="og:url" content="https://josemelo.cl/">
+<meta property="og:image" content="https://josemelo.cl/media/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El nombre José Melo en letras grandes, con videos dentro de las O y un cabezal de edición rosado.">
+<meta property="og:locale" content="es_CL">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A2B1D">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="media/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icono-180.png">
+<link rel="preconnect" href="https://videos.josemelo.cl">
+<link rel="preload" href="fuentes/MZEmpalme-Ultra.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "José Melo", "alternateName": "José Melo Tejerina", "jobTitle": "Editor de video y motion designer", "url": "https://josemelo.cl/", "address": {"@type": "PostalAddress", "addressLocality": "Santiago", "addressCountry": "CL"}, "sameAs": ["https://www.linkedin.com/in/jos%C3%A9-melo-tejerina-053a07355"]}</script>
+</head>
+<body>
+<a class="saltar" href="#trabajos" data-t="saltar">Ir a los trabajos</a>
+
+<header class="portada" id="inicio">
+  <div class="barra">
+    <span>Santiago, Chile</span>
+    <nav aria-label="Secciones" data-ta="secciones"><a href="#reel">Reel</a><a href="#trabajos" data-t="trabajos">Trabajos</a><a href="#experiencia" data-t="experiencia">Experiencia</a><a href="#contacto" data-t="contacto">Contacto</a><button id="idioma" type="button" lang="en"><span class="largo">English</span><span class="corto">EN</span></button></nav>
+  </div>
+  <div class="linea-nombre" id="linea-nombre">
+    <h1 id="nombre" aria-label="José Melo">José Melo</h1>
+    <div class="clips" id="clips" role="slider" tabindex="0" aria-label="Elegir un trabajo" data-ta="elegir"></div>
+    <button class="etiqueta" id="etiqueta" type="button" hidden><i>▶</i><span></span><small></small></button>
+  </div>
+  <div class="bajada">
+    <p class="rol" data-t="rol">Editor de video y motion designer</p>
+    <p class="intro" data-t="intro">Edito y animo campañas de salud pública, notas y reels para el Ministerio de Salud en Azar Producciones. Antes, publicidad para Samsung y LATAM.</p>
+    <div class="acciones"><a class="boton lleno" href="#reel" data-t="ver_reel">Ver el reel</a><a class="boton" href="#contacto" data-t="escribirme">Escribirme</a><button class="boton chico" id="pausa" type="button" aria-pressed="false">Pausar movimiento</button></div>
+  </div>
+</header>
+
+<main>
+<section class="reel" id="reel">
+  <div class="presenta">
+    <h2>Reel 2026</h2>
+    <p data-t="reel_texto">Un minuto y 38 segundos, en ocho partes. Toca una para saltar ahí.</p>
+  </div>
+  <div class="visor">
+    <video id="video" playsinline preload="none" poster="media/reel.jpg" src="https://videos.josemelo.cl/reel.mp4" aria-label="Reel 2026 de José Melo" data-ta="reel_video"></video>
+    <button id="play" type="button" aria-label="Reproducir el reel"><i>▶</i></button>
+    <button id="mudo" type="button" aria-label="Silenciar el reel"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l8-7v24l-8-7H3z"/><g class="onda"><path d="M20 11h3v10h-3zM25 7h3v18h-3z"/></g><g class="cruz"><path d="M20 13l2-2 8 8-2 2z"/><path d="M28 11l2 2-8 8-2-2z"/></g></svg></button>
+  </div>
+  <div class="capitulos" id="capitulos"></div>
+</section>
+
+<section class="trabajos" id="trabajos">
+  <div class="cabeza"><h2 data-t="trabajos">Trabajos</h2><div class="filtros" id="filtros" role="group" aria-label="Filtrar trabajos" data-ta="filtrar"></div></div>
+  <div class="verticales" id="verticales" tabindex="0" role="group" aria-label="Piezas verticales" data-ta="verticales"></div>
+  <div class="guia" id="guia"><button type="button" id="g-ant" aria-label="Piezas anteriores" data-ta="anteriores"><i class="vuelta">→</i></button><div class="tramos" id="tramos" aria-hidden="true"><div></div><div></div></div><button type="button" id="g-sig" aria-label="Más piezas" data-ta="mas"><i>→</i></button></div>
+  <div class="horizontales" id="horizontales"></div>
+</section>
+
+<section class="experiencia" id="experiencia">
+  <div class="cabeza"><h2 data-t="experiencia">Experiencia</h2><button class="boton chico" id="detalle" type="button" aria-controls="lineas"></button></div>
+  <div class="regla" id="regla" aria-hidden="true"></div>
+  <ol id="lineas"></ol>
+  <p class="formacion"><b data-t="formacion_t">Formación</b> <span id="formacion">Licenciatura en Dirección Audiovisual, Pontificia Universidad Católica de Chile, 2025</span></p>
+</section>
+
+<section class="oficio" id="herramientas">
+  <h2 data-t="herramientas">Herramientas</h2>
+  <dl class="fichas">
+    <div class="edicion"><svg id="d-edicion" viewBox="0 0 800 240" preserveAspectRatio="xMinYMid slice" aria-hidden="true"></svg><dt data-t="h_edicion">Edición y posproducción</dt><dd>Premiere Pro, After Effects, Audition, Photoshop, Illustrator, CapCut</dd></div>
+    <div class="color"><button id="rueda" type="button"><svg id="d-color" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></button><dt data-t="h_color">Color</dt><dd>DaVinci Resolve</dd></div>
+    <div class="animacion"><svg id="d-animacion" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" role="group"></svg><dt data-t="h_animacion">Animación</dt><dd><span data-t="h_animacion_d">Blender en 3D, OpenToonz en 2D</span></dd></div>
+    <div class="camara"><button id="disparo" type="button" aria-label="Sacar una foto" data-ta="disparo"><svg id="d-camara" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></button><dt data-t="h_camara">Cámara</dt><dd><span data-t="h_camara_d">Sony FS5, a6500 y a7 III, Canon C200, DJI Pocket 2</span></dd></div>
+    <div class="audio"><div class="teclado" id="teclado" role="group" aria-label="Sintetizador de ocho notas" data-ta="piano"><svg id="d-audio" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true"></svg></div><dt data-t="h_audio">Audio</dt><dd>Tascam DR-40, Zoom H4, DJI Mic Mini</dd></div>
+    <div class="idiomas"><div class="saludos"><button type="button" data-idioma="es" lang="es" aria-label="Hola, ver el sitio en español">Hola</button><button type="button" data-idioma="en" lang="en" aria-label="Hello, view the site in English">Hello</button></div><dt data-t="h_idiomas">Idiomas</dt><dd><span data-t="h_idiomas_d">Español nativo, inglés avanzado</span></dd></div>
+  </dl>
+</section>
+</main>
+
+<section class="contacto" id="contacto">
+  <h2 class="ajuste" data-texto="Hablemos" data-t="hablemos">Hablemos</h2>
+  <div class="vias">
+    <div><span data-t="correo">Correo</span><a id="correo" href="mailto:josemfrancisco0@gmail.com">josemfrancisco0@gmail.com</a><button class="boton chico" id="copiar" type="button">Copiar correo</button></div>
+    <div><span>WhatsApp</span><a id="wsp" href="https://wa.me/56974178706" target="_blank" rel="noopener">+56 9 7417 8706</a></div>
+    <div><span>LinkedIn</span><a id="lin" href="https://www.linkedin.com/in/jos%C3%A9-melo-tejerina-053a07355" target="_blank" rel="noopener">José Melo Tejerina</a></div>
+    <div id="cvcaja" hidden><span data-t="cv">Currículum</span><a id="cv" href="#" data-t="cv_bajar">Descargar en PDF</a></div>
+  </div>
+</section>
+
+<footer class="pie">
+  <p class="creditos"><span data-t="credito_son">Incluye una grabación de horsthorstensen (Freesound), modificada.</span> <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+  <div class="bromas">
+    <button class="boton chico" id="susto" type="button" data-t="susto">Screamer</button>
+    <button class="boton chico" id="boom" type="button" data-t="boom">Autodestrucción</button>
+  </div>
+</footer>
+
+<dialog id="ficha" aria-labelledby="f-titulo">
+  <button class="cerrar" type="button" aria-label="Cerrar" data-ta="cerrar"><i>×</i></button>
+  <div class="f-media" id="f-media"></div>
+  <div class="f-texto"><h3 id="f-titulo"></h3><p id="f-desc"></p><dl id="f-datos"></dl><p id="f-enlace"></p>
+  <div class="f-nav"><button class="boton" type="button" id="f-ant" data-t="anterior">Anterior</button><button class="boton" type="button" id="f-sig" data-t="siguiente">Siguiente</button></div></div>
+</dialog>
+<script src="js/sitio.js"></script>
+</body>
+</html>

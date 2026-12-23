@@ -1,0 +1,204 @@
+{
+ "cv": "",
+ "paleta": "pabellon",
+ "correo": "josemfrancisco0@gmail.com",
+ "telefono": "+56 9 7417 8706",
+ "whatsapp": "56974178706",
+ "linkedin": "https://www.linkedin.com/in/jos%C3%A9-melo-tejerina-053a07355",
+ "reel": "https://videos.josemelo.cl/reel.mp4",
+ "reel_poster": "media/reel.jpg",
+ "reel_proxy": "media/reel-proxy.mp4",
+ "capitulos": [
+  {
+   "nombre": "Campañas",
+   "desde": 2.13,
+   "hasta": 32.9,
+   "en": {
+    "nombre": "Campaigns"
+   }
+  },
+  {
+   "nombre": "Autoridades",
+   "desde": 32.9,
+   "hasta": 51.7,
+   "en": {
+    "nombre": "Officials"
+   }
+  },
+  {
+   "nombre": "Notas",
+   "desde": 51.7,
+   "hasta": 66.83,
+   "en": {
+    "nombre": "Stories"
+   }
+  },
+  {
+   "nombre": "Terreno",
+   "desde": 66.83,
+   "hasta": 70.47,
+   "en": {
+    "nombre": "Field"
+   }
+  },
+  {
+   "nombre": "Tráiler",
+   "desde": 70.47,
+   "hasta": 76.73,
+   "en": {
+    "nombre": "Trailer"
+   }
+  },
+  {
+   "nombre": "Motion",
+   "desde": 76.73,
+   "hasta": 83,
+   "en": {
+    "nombre": "Motion"
+   }
+  },
+  {
+   "nombre": "Cine y TV",
+   "desde": 83,
+   "hasta": 89.27,
+   "en": {
+    "nombre": "Film and TV"
+   }
+  },
+  {
+   "nombre": "Cierre",
+   "desde": 89.27,
+   "hasta": 98.6,
+   "en": {
+    "nombre": "Ending"
+   }
+  }
+ ],
+ "experiencia": [
+  {
+   "lugar": "Azar Producciones",
+   "cargo": "Editor, animador y camarógrafo de apoyo",
+   "periodo": "Nov 2025 a hoy",
+   "desde": "2025-11",
+   "hasta": "",
+   "texto": "Edito y animo cápsulas de campañas de salud pública para el Ministerio de Salud, reels con comunicados oficiales, videos para eventos de gobierno y compactos de prensa.",
+   "en": {
+    "lugar": "Azar Producciones",
+    "cargo": "Editor, animator and support camera operator",
+    "periodo": "Nov 2025 to present",
+    "texto": "I edit and animate public health campaign videos for the Ministry of Health, reels with official announcements, videos for government events and press packages."
+   }
+  },
+  {
+   "lugar": "Propalta",
+   "cargo": "Editor y colorista freelance",
+   "periodo": "Nov 2025",
+   "desde": "2025-11",
+   "hasta": "2025-11",
+   "texto": "Publicidad para Samsung, campaña Avión Solidario de LATAM en horizontal, reel y X, y color para el Growth Summit de Walmart.",
+   "en": {
+    "lugar": "Propalta",
+    "cargo": "Freelance editor and colorist",
+    "periodo": "Nov 2025",
+    "texto": "Ads for Samsung, LATAM’s Avión Solidario campaign in horizontal, reel and X formats, and color for Walmart’s Growth Summit."
+   }
+  },
+  {
+   "lugar": "Rojizo Comunicaciones",
+   "cargo": "Editor y motion designer",
+   "periodo": "Jul a oct 2025",
+   "desde": "2025-07",
+   "hasta": "2025-10",
+   "texto": "Videos institucionales para CITUC UC y Magísters UC, motion graphics 3D y rescate de material inestable en After Effects.",
+   "en": {
+    "lugar": "Rojizo Comunicaciones",
+    "cargo": "Editor and motion designer",
+    "periodo": "Jul to Oct 2025",
+    "texto": "Institutional videos for CITUC UC and Magísters UC, 3D motion graphics and rescue of shaky footage in After Effects."
+   }
+  },
+  {
+   "lugar": "Rojizo Comunicaciones",
+   "cargo": "Diseñador de motion graphics, práctica",
+   "periodo": "Nov 2024 a feb 2025",
+   "desde": "2024-11",
+   "hasta": "2025-02",
+   "texto": "Elementos animados para cápsulas informativas e intros de programas.",
+   "en": {
+    "lugar": "Rojizo Comunicaciones",
+    "cargo": "Motion graphics designer, internship",
+    "periodo": "Nov 2024 to Feb 2025",
+    "texto": "Animated elements for explainers and show intros."
+   }
+  },
+  {
+   "lugar": "La Ciudad de las Ratas",
+   "cargo": "Fotografía, guion y locaciones",
+   "periodo": "Abr a jun 2024",
+   "desde": "2024-04",
+   "hasta": "2024-06",
+   "texto": "Cortometraje universitario.",
+   "enlace": "https://www.youtube.com/watch?v=qgGo-w4Vdgo",
+   "en": {
+    "lugar": "La Ciudad de las Ratas",
+    "cargo": "Cinematography, script and locations",
+    "periodo": "Apr to Jun 2024",
+    "texto": "University short film."
+   }
+  },
+  {
+   "lugar": "Mala Niña",
+   "cargo": "Codirección y montaje",
+   "periodo": "Jul a dic 2023",
+   "desde": "2023-07",
+   "hasta": "2023-12",
+   "texto": "Proyecto universitario de ficción.",
+   "en": {
+    "lugar": "Mala Niña",
+    "cargo": "Co-direction and editing",
+    "periodo": "Jul to Dec 2023",
+    "texto": "University fiction project."
+   }
+  },
+  {
+   "lugar": "CNN Chile y PUC",
+   "cargo": "Motion graphics y montaje, práctica",
+   "periodo": "Mar a ago 2023",
+   "desde": "2023-03",
+   "hasta": "2023-08",
+   "texto": "Edición, color, motion graphics y arte de set del programa OCTAV-I.A.",
+   "en": {
+    "lugar": "CNN Chile and PUC",
+    "cargo": "Motion graphics and editing, internship",
+    "periodo": "Mar to Aug 2023",
+    "texto": "Editing, color, motion graphics and set art for the show OCTAV-I.A."
+   }
+  }
+ ],
+ "formacion": "Licenciatura en Dirección Audiovisual, Pontificia Universidad Católica de Chile, 2025",
+ "en": {
+  "formacion": "Bachelor’s degree in Audiovisual Directing, Pontificia Universidad Católica de Chile, 2025"
+ },
+ "portada": [
+  "robotica",
+  "eucaliptus",
+  "vapeo",
+  "march",
+  "octav",
+  "certificado",
+  "daga",
+  "exkarta",
+  "trailer",
+  "walmart",
+  "senales",
+  "deportistas",
+  "elefante",
+  "vacunas",
+  "congratulations",
+  "donacion",
+  "mpox",
+  "apocalipsis",
+  "octubre-rosa",
+  "oftalmologia"
+ ]
+}

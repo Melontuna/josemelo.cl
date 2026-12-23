@@ -1,0 +1,22 @@
+obturador.wav
+Grabación original: "camera-shutter", de horsthorstensen (Freesound), incluida en sound-theme-freedesktop 0.8.
+Licencia: Creative Commons Atribución-CompartirIgual 3.0 (CC BY-SA 3.0), https://creativecommons.org/licenses/by-sa/3.0/deed.es
+Cambios: recortada, más lenta y grave, ecualizada y reforzada con los mismos golpes de la grabación.
+Esta versión modificada se comparte con la misma licencia.
+
+autodestruccion.wav
+Alarma (0 a 4 s), hecha con:
+- "nuke_alarm", de sirplus (Freesound 25031), CC0 1.0 (dominio público).
+- Bocinas del tren BR Class 323 para BVE, de Steve Green, Anthony Bowden y Steve Thomas, dominio público.
+Explosión (crece desde los 2,7 s y estalla de 4 a 4,3 s), hecha con:
+- "final explosion large", "final explosion medium", "nuke", "explosion nuke" y "explosion ayym", de Endless Sky, dominio público (basados en sonidos de Freesound).
+- "cannon_boom7", de ReadeOnly (Freesound 186951), CC0 1.0 (dominio público).
+Cambios: en capas, con otra velocidad, ecualizadas y recortadas.
+
+gnomo.wav
+Audio entregado por José Melo: "Im a Gnome meme sound effect woo". Es de su autor original; no se conoce su licencia.
+Cambios: sin el silencio inicial (parte en 0,54 s), 0,3 s, volumen ajustado.
+
+grito.wav
+Audio entregado por José Melo: "Slendytubbies classic Tinky Winky scream full version". Es de su autor original; no se conoce su licencia.
+Cambios: solo los primeros 0,45 s del grito (parte en 0,462 s) y a un volumen mucho más bajo.
